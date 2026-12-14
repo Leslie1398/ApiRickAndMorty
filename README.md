@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # RickAndMorty
 
 # 🧪 Rick and Morty App - Vue 3
@@ -19,7 +17,6 @@ Aplicación creada con Vue 3 + Vite que consume la API de Rick and Morty.
 
 - Vue 3 (Composition API)
 - Vite
-=======
 
 # 🧪 Rick and Morty App
 
@@ -45,7 +42,6 @@ Aplicación web desarrollada con **Vue 3 y Vite**, que consume la API oficial de
 - SweetAlert2
 - Vitest
 
-<<<<<<< HEAD
 ## 📦 Instalación
 
 ```bash
