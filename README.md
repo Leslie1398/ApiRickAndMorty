@@ -80,7 +80,7 @@ https://ricky-and-morty-rho.vercel.app
 **1. Clonar el repositorio**
 
 ```bash
-git clone https://github.com/TU-USUARIO/RickAndMorty.git
+git clone https://github.com/TU-USUARIO/ApiRickAndMorty.git
 ```
 
 **2. Entrar al directorio**
