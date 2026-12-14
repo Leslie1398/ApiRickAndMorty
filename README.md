@@ -1,3 +1,4 @@
+RickAndMorty
 🧪 Rick and Morty App - Vue 3
 Aplicación creada con Vue 3 + Vite que consume la API de Rick and Morty.
 
@@ -14,12 +15,16 @@ Vite
 Bootstrap 5
 SweetAlert2
 Vitest
+
 📦 Instalación
 npm install
-```sh
+``sh
 npm install
 Compile and Hot-Reload for Development
 npm run dev
+
 Compile and Minify for Production
 npm run build
+
 Url en vercel
+https://ricky-and-morty-rho.vercel.app
