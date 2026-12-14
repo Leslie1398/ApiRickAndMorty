@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RickAndMorty
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,6 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+# RickyAndMorty
+>>>>>>> f26f2ee30d409d45376f3e3926420c03e734abf7
