@@ -199,6 +199,7 @@ onMounted(async ()=> {
       </span>
 
       <button class="btn btn-secondary ms-2" @click="pagina++" :disabled="pagina===totalPaginas">
+        
         Siguiente
       </button>
 
@@ -240,6 +241,15 @@ onMounted(async ()=> {
       </div>
     </div>
   </div>
-  
-  
 </template>
+
+
+
+
+
+
+
+
+
+
+

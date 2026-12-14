@@ -8,7 +8,7 @@ describe('Favoritos', () => {
 
     const personaje = { id: 1, name: 'Rick' }
 
-    // simular addFavorite
+    // simular personaje favorito
     favoritos.push(personaje)
 
     expect(favoritos.length).toBe(1)
@@ -28,3 +28,9 @@ describe('Favoritos', () => {
   })
 
 })
+
+
+
+
+
+
